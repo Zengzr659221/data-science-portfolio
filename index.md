@@ -2,7 +2,7 @@
 **Zeng Zhaorong**
 
 ## About Me
-I am an undergraduate student majoring in Software Engineering.
+I am a master student majoring in Data Science (Computational Linguistics) and my undergraduate major is Software Engineering
 
 ## Technical Skills
 - Programming: Python, C++
